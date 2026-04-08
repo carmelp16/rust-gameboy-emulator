@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "crates/gb-core",
+    "crates/gb-desktop",
+]
+resolver = "2"
